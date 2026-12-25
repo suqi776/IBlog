@@ -116,6 +116,9 @@ export default defineConfig({
 	image: {
 		// 组件可自行传入 layout/widths；这里只控制 Markdown 正文图片
 		layout: "none",
+
+		// SVG 图片处理配置，允许在 Markdown 中使用 SVG 图片
+		dangerouslyProcessSVG: true,
 	},
 
 	integrations: [

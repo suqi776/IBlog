@@ -23,16 +23,6 @@ export const friendsPageConfig: FriendsPageConfig = {
 // 友链配置
 export const friendsConfig: FriendLink[] = [
 	{
-		title: "夏夜流萤",
-		imgurl:
-			"https://weavatar.com/avatar/d252655d40d6874417a720bad0a6c5f77f8f6a1fd2f882f8f338402dc37e4190?s=640",
-		desc: "飞萤之火自无梦的长夜亮起，绽放在终竟的明天。",
-		siteurl: "https://blog.cuteleaf.cn",
-		tags: ["Blog"],
-		weight: 10, // 权重，数字越大排序越靠前
-		enabled: true, // 是否启用
-	},
-	{
 		title: "Firefly Docs",
 		imgurl: "https://docs-firefly.cuteleaf.cn/logo.png",
 		desc: "Firefly主题模板文档",
@@ -42,14 +32,32 @@ export const friendsConfig: FriendLink[] = [
 		enabled: true,
 	},
 	{
-		title: "Astro",
-		imgurl: "https://avatars.githubusercontent.com/u/44914786?v=4&s=640",
-		desc: "The web framework for content-driven websites. ⭐️ Star to support our work!",
-		siteurl: "https://github.com/withastro/astro",
-		tags: ["Framework"],
-		weight: 8,
-		enabled: true,
+    	title: "周润发",
+    	siteurl: " https://blog.zrf.me",
+    	imgurl: "https://blog.zrf.me/img/logo.webp",
+    	desc: "收录开源，好用的互联网项目",
+		tags: ["Blog"],
+    	weight: 5,
+    	enabled: true
 	},
+	{
+		title: "Elykia",
+		siteurl: "https://blog.elykia.cn/",
+		imgurl: "https://bu.dusays.com/2024/10/25/671b2438203a6.gif",
+		desc: "致以无暇之人",
+		tags: ["Blog"],
+		weight: 5,
+		enabled: true
+	},
+	{
+		title: "xyx404",
+		siteurl: "https://xyx404.github.io/us.kg",
+		imgurl: "https://fastly.jsdelivr.net/npm/xyx404blogphoto@1.2.23/avatar.webp",
+		desc: "在努力和摆烂中选择了努力摆烂AWA",
+		tags: ["Blog"],
+		weight: 5,
+		enabled: true
+	}
 ];
 
 // 获取启用的友链并进行排序

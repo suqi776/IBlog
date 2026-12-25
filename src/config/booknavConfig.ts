@@ -65,6 +65,25 @@ export const booknavConfig: BooknavGroup[] = [
 				desc: "一个功能强大且灵活的 CSS 框架",
 				weight: 6,
 			},
+			{
+				title:"Vercel",
+				url:"https://vercel.com",
+				desc:"前端部署平台",
+				weight:5,
+			},
+			{
+				title:"Cloudflare",
+				url:"https://dash.cloudflare.com",
+				desc:"网络服务和安全平台",
+				weight:4,
+			},
+			{
+				title:"GoDaddy",
+				url:"https://www.godaddy.com",
+				desc:"域名注册和托管服务",
+				weight:3,
+			}
+
 		],
 	},
 	{
@@ -129,6 +148,12 @@ export const booknavConfig: BooknavGroup[] = [
 				desc: "把代码片段生成漂亮的图片",
 				weight: 8,
 			},
+			{
+				title: "KMS激活工具",
+				url: "https://kms.cx/",
+				desc: "提供各种软件的KMS激活服务",
+				weight: 7,
+			}
 		],
 	},
 	{
