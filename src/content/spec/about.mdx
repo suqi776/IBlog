@@ -1,0 +1,71 @@
+# 关于我 / About Me
+
+你好！我是 **Su77**。
+
+##  技能
+export const skills = [
+  { name: "Java", icon: "java" },
+  { name: "Node", icon: "nodejs" },
+  { name: "Vue", icon: "vuejs" },
+  { name: "JS", icon: "javascript" },
+  { name: "HTML", icon: "html5" },
+  { name: "Git", icon: "git" },
+  { name: "Python", icon: "python" },
+  { name: "CSS3", icon: "css3" },
+  { name: "TypeScript", icon: "typescript" },
+  { name: "React", icon: "react" },
+  { name: "NPM", icon: "npm" },
+];
+
+export const getIconUrl = (icon) => { 
+  return "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/" + icon + "/" + icon + "-original.svg"; 
+};
+
+<div style={{
+  fontFamily: "system-ui, sans-serif",
+}}>
+
+  <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
+    {skills.map((s) => (
+      <div
+        key={s.name}
+        style={{
+          display: "inline-flex",
+          alignItems: "center",
+          border: "1px solid #808080",
+          gap: "10px",
+          borderRadius: "1rem",
+          padding: "6px 18px 6px 6px",
+          fontWeight: 700,
+          fontSize: "17px",
+        }}
+      >
+        <span
+          style={{
+            width: "34px",
+            height: "34px",
+            display: "inline-flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          <img
+            style={{ borderRadius: "0" }}
+            src={getIconUrl(s.icon)}
+            alt={s.name}
+            width="20"
+            height="20"
+          />
+        </span>
+        {s.name}
+      </div>
+    ))}
+  </div>
+</div>
+
+## 🛠️ 关于本站
+
+> 开启创造力，用代码构建有趣的东西。
+
+*感谢你的来访！希望在这里能找到对你有用的内容！*
+
