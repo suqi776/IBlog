@@ -5,7 +5,7 @@ pinned: false
 description: 代理
 tags: [pnpm, clash]
 category: 开发工具
-image: ./images/firefly3.avif
+image: ./images/yxw1.jpg
 slug: clash
 ---
 
